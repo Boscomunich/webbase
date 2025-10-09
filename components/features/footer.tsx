@@ -37,7 +37,7 @@ export default function Footer() {
               <div className="flex items-center gap-3 text-gray-300">
                 <Mail className="w-4 h-4" />
                 <span className="text-sm">Email us</span>
-                <span className="text-sm">contact@webbase.com</span>
+                <span className="text-sm">contact@webbase.com.ng</span>
               </div>
             </div>
           </div>

@@ -1,5 +1,9 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { AllProjects } from "./all";
+import { BrandingProjects } from "./branding";
+import { UIUXProjects } from "./uiux";
+import { DevelopmentProjects } from "./development";
+import { CybersecurityProjects } from "./cyber-security";
 
 export default function Portfolio() {
   return (
@@ -94,6 +98,18 @@ export default function Portfolio() {
           </TabsList>
           <TabsContent value="all" className="w-full">
             <AllProjects />
+          </TabsContent>
+          <TabsContent value="branding" className="w-full">
+            <BrandingProjects />
+          </TabsContent>
+          <TabsContent value="ui/ux" className="w-full">
+            <UIUXProjects />
+          </TabsContent>
+          <TabsContent value="development" className="w-full">
+            <DevelopmentProjects />
+          </TabsContent>
+          <TabsContent value="cyber security" className="w-full">
+            <CybersecurityProjects />
           </TabsContent>
         </Tabs>
       </div>

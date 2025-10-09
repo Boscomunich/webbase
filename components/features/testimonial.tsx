@@ -10,22 +10,28 @@ import {
 
 const testimonials = [
   {
+    name: "Dr. Stephanie Woods",
+    platform: "Hospyta",
+    review:
+      "WebBase exceeded our expectations in developing Hospyta. They built a seamless and intuitive healthcare platform that perfectly combines functionality with modern design. The user interface is clean, easy to navigate, and optimized for performance. Their team communicated clearly at every stage and delivered on time without compromising quality. We’ve already received incredible feedback from users and partners alike.",
+  },
+  {
     name: "Desmond Crooker",
-    platform: "Amcec health",
+    platform: "Amcec Health",
     review:
       "Working with WebBase was a game-changer for our business. Their team took the time to understand our goals and delivered a stunning, high-performance website that not only looks great but functions flawlessly. From design to deployment, their attention to detail and commitment to quality were unmatched. We’ve seen a noticeable boost in user engagement and client inquiries since the launch. Highly recommend WebBase to any business looking for a reliable and innovative web development partner.",
   },
   {
-    name: "Desmond Crooker",
-    platform: "Amcec health",
+    name: "Pastor David Onuoha",
+    platform: "Homeofvictory",
     review:
-      "Working with WebBase was a game-changer for our business. Their team took the time to understand our goals and delivered a stunning, high-performance website that not only looks great but functions flawlessly. From design to deployment, their attention to detail and commitment to quality were unmatched. We’ve seen a noticeable boost in user engagement and client inquiries since the launch. Highly recommend WebBase to any business looking for a reliable and innovative web development partner.",
+      "WebBase brought our vision for Homeofvictory to life in the most inspiring way. They designed a beautiful, responsive, and spiritually uplifting website that helps us reach people across the world. The team was patient, creative, and deeply committed to understanding our mission. Our online community has grown significantly since the site launched — truly a blessing to work with them.",
   },
   {
-    name: "Desmond Crooker",
-    platform: "Amcec health",
+    name: "Dr. Felicia Grant",
+    platform: "Nursiscope",
     review:
-      "Working with WebBase was a game-changer for our business. Their team took the time to understand our goals and delivered a stunning, high-performance website that not only looks great but functions flawlessly. From design to deployment, their attention to detail and commitment to quality were unmatched. We’ve seen a noticeable boost in user engagement and client inquiries since the launch. Highly recommend WebBase to any business looking for a reliable and innovative web development partner.",
+      "The WebBase team delivered a world-class website for Nursiscope. Their expertise in design, branding, and performance optimization was evident from start to finish. The site perfectly captures our mission of transforming healthcare through research and innovation. We appreciated their professionalism, creativity, and ability to turn complex ideas into a visually stunning and functional platform.",
   },
 ];
 

@@ -1,5 +1,7 @@
 import heroImg from "@/public/webbase-hero-image.png";
+import graph from "@/public/graph.png";
 import { Button } from "../ui/button";
+import Image from "next/image";
 
 export function HeroSection() {
   return (
@@ -30,8 +32,7 @@ export function HeroSection() {
 
           {/* This seems duplicate - consider removing or modifying */}
           <div className="text-lg lg:text-xl text-center text-gray-300 lg:w-[40%]">
-            Join us in revolutionizing the way businesses connect and thrive
-            globally.
+            <Image src={graph} alt="graph image" />
           </div>
         </div>
 
@@ -40,8 +41,8 @@ export function HeroSection() {
             Build an entirely new World
           </h1>
           <div className="text-lg lg:text-xl text-gray-300 mt-4">
-            Join us in revolutionizing the way businesses connect and thrive
-            globally.
+            Picture it as a roadmap, tailored at any stage and growth of your
+            business
           </div>
         </div>
       </div>
